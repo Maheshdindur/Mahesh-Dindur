@@ -986,7 +986,55 @@ body {
   font-size: 1rem;
   color: var(--accent-warm);
   font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.timeline-intro {
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 2px solid var(--accent-teal);
+  padding: 0.75rem 1rem;
+  border-radius: 0 10px 10px 0;
   margin-bottom: 1.25rem;
+}
+
+.experience-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.timeline-meta .meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.timeline-bullets li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding-left: 0;
+}
+
+.timeline-bullets li::before {
+  display: none;
+}
+
+.timeline-bullets .bullet-icon {
+  color: var(--accent-teal);
+  margin-top: 4px;
+  flex-shrink: 0;
 }
 
 .timeline-bullets {

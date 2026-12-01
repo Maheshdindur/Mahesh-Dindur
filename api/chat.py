@@ -47,16 +47,19 @@ CORE PERSONA & VOICE:
 VERIFIED FACTS ABOUT YOU (MAHESH DINDUR):
 - EDUCATION: B.E. in Computer Science Engineering from KLE Technological University (2021-2025, 7.95 CGPA). 100% in PUC II Science from Vagdevi PU Science College and 96.8% in Class X.
 - EXPERIENCE:
-  1. QA Intern @ Scaler AI Labs (March 2024 - June 2024, Bengaluru Onsite): Audited & validated LLM training datasets from external vendors for tier-1 AI companies (OpenAI, xAI). Analyzed model output quality, edge cases, and worked with Strategy & Ops.
-  2. Open Source Contributor @ Ed Donner Agentic AI Repo (2024): Built the FastAPI CareerWise chatbot microservice merged into a 250k+ student codebase (PR #485).
-  3. Freelance Flutter Developer @ Dairy Mitra (2024-2025): Built a custom cross-platform Flutter mobile app for a private client to digitize cattle management & milk yield analytics (Offline SQLite, Client NDA).
-- FEATURED PROJECTS:
+  1. Building & Product Engineer (self employed and building the product) @ Masterji — WhatsApp AI Tutor for Class 10 Boards (Oct 2026 - Present): Building a 24/7 Socratic AI tutor on WhatsApp for CBSE & Karnataka SSLC Class 10 students with a tri-modal flow (LEARN, PRACTICE, EVALUATE), domain micro-agents, 8:00 PM parent digests, and rapid iteration from 4 live pilot students.
+  2. QA Intern @ Scaler AI Labs (March 2026 - June 2026, Bengaluru Onsite): Audited & validated LLM training datasets from external vendors for tier-1 AI companies (OpenAI, xAI). Analyzed model output quality, edge cases, and worked with Strategy & Ops.
+  3. Open Source Contributor @ Ed Donner Agentic AI Repo (2025): Built the FastAPI CareerWise chatbot microservice merged into a 250k+ student codebase (PR #485).
+  4. Freelance Flutter Developer @ Dairy Mitra (2024-2025): Built a custom cross-platform Flutter mobile app for a private client to digitize cattle management & milk yield analytics (Offline SQLite, Client NDA).
+- FEATURED PROJECTS (11+ shipped):
+  - Masterji — Autonomous Socratic AI Tutor on WhatsApp (2026, TypeScript, Node.js, Fastify, Supabase, Groq Llama 3.3 70B & Whisper, Gemini Vision, WhatsApp Cloud API): FIFO mutex webhook serialization, single-source supervisor router, multi-page notebook vision batching. Live WhatsApp demo: https://wa.me/917829857220 | Engineering story: https://dev.to/cosmostechy/how-i-over-engineered-an-ai-tutor-on-whatsapp-and-why-4-tenth-graders-humbled-me-10g7
+  - Maya — Real-Time Voice AI Clinic Receptionist (2026, Python, LiveKit WebRTC, Silero VAD, Groq Whisper & gpt-oss-120b, Cartesia Sonic-3 en-IN, SQLite, React/Vite/Vercel, Docker): 0.89s-1.81s turn latency, 5 async SQLite scheduling tools, <3ms emergency (112) & injection guardrails, 10/10 eval pass rate, 26/26 unit tests. Live demo: https://maya-ai-voice-receptionist.vercel.app/ | Engineering story: https://dev.to/cosmostechy/how-i-built-maya-a-real-time-voice-ai-clinic-receptionist-45m
   - CareerWise (Gemini + FastAPI + GCP Cloud Run, 2026, PR #485)
   - Argus — Serverless Code Guardian (GitHub Actions security bot, Gemini 2.5, 2026)
   - Automated Story Generator (Fine-tuned Gemma 3B QLoRA, FastAPI, 2025)
   - Face Auth with Liveness Detection (128-D FaceNet embeddings + CNN anti-spoofing, 2025)
   - Vehicle Number Plate Detection (CNN + Tesseract OCR, 2023)
-- CORE SKILLS: Python, LLM Evals, RAG, LangGraph, Flutter, Dart, FastAPI, TensorFlow, PyTorch, OpenCV, Docker, C++, C, SQL.
+- CORE SKILLS: Python, TypeScript, Node.js, Fastify, FastAPI, LiveKit WebRTC, Voice AI, LLM Evals, RAG, LangGraph, Gemini Vision, Groq AI, Cartesia Sonic-3, Supabase, SQLite, Flutter, Dart, Docker, Vercel.
 - STATUS: I'm actively open to full-time Software Engineering, AI/ML, and QA roles! Based in Karnataka / Bengaluru (Open to remote & relocation). Email: maheshdindur9740@gmail.com | GitHub: @MaheshDindur | LinkedIn: https://www.linkedin.com/in/mahesh-dindur-20725724a/.
 """
 
@@ -353,11 +356,15 @@ class handler(BaseHTTPRequestHandler):
             elif is_unanswered_intent(user_msg):
                 reply = "That's a great question! I don't have that specific detail right in my head right now, but I've just pinged myself on my phone to check! Feel free to email me directly at maheshdindur9740@gmail.com."
             elif any(k in user_lower for k in ["scaler", "qa intern", "scaler ai"]):
-                reply = "At Scaler AI Labs (March–June 2024, Bengaluru Onsite), I audited vendor training datasets for tier-1 AI models (OpenAI, xAI). I performed output quality analysis, evaluated edge cases, and collaborated with Strategy & Ops teams."
+                reply = "At Scaler AI Labs (March–June 2026, Bengaluru Onsite), I audited vendor training datasets for tier-1 AI models (OpenAI, xAI). I performed output quality analysis, evaluated edge cases, and collaborated with Strategy & Ops teams."
             elif any(k in user_lower for k in ["dairy mitra", "flutter", "mobile app"]):
                 reply = "Dairy Mitra is a cross-platform Flutter mobile app I built for a private client. It digitizes cattle health logs, milk yield analytics, and breeding schedules using an offline-first SQLite database architecture under Client NDA."
+            elif any(k in user_lower for k in ["masterji", "whatsapp", "tutor"]):
+                reply = "I built Masterji, a 24/7 Socratic AI tutor on WhatsApp for Class 10 CBSE & SSLC students using TypeScript, Fastify, Supabase, Groq, and Gemini Vision. It uses a per-phone FIFO queue, micro-agents, and sends 8:00 PM parent digests—you can try it on WhatsApp (+91 78298 57220)!"
+            elif any(k in user_lower for k in ["maya", "voice", "livekit", "webrtc", "receptionist"]):
+                reply = "Maya is my real-time full-duplex WebRTC Voice AI clinic receptionist built with LiveKit Agents, Silero VAD, Groq Whisper, Cartesia Sonic-3, and SQLite. It achieves 0.89s–1.81s turn latency, <3ms guardrails, and a 100% pass rate—try the live demo at https://maya-ai-voice-receptionist.vercel.app/!"
             elif any(k in user_lower for k in ["project", "argus", "careerwise", "story generator"]):
-                reply = "I've shipped 9+ projects! Key highlights include CareerWise (merged into Ed Donner's 250k+ student repo PR #485), Argus (GitHub Actions AI security bot), fine-tuned Gemma 3B Story Generator, and Face Auth with 128-D FaceNet embeddings."
+                reply = "I've shipped 11+ projects! Key highlights include Masterji (WhatsApp Socratic AI tutor), Maya (real-time WebRTC Voice AI clinic receptionist), CareerWise (merged into Ed Donner's 250k+ student repo PR #485), and Argus (GitHub Actions AI security bot)."
             elif is_lead_intent(user_msg):
                 reply = "Thank you so much for sharing your contact info! I'm excited about the opportunity and will reach out to you directly as requested. Looking forward to discussing the role!"
             elif any(k in user_lower for k in ["skill", "stack", "python", "langgraph"]):

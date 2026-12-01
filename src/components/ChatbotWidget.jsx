@@ -185,10 +185,14 @@ export const ChatbotWidget = () => {
     const lower = userMsg.toLowerCase();
     let reply = "Hello there! I'm Mahesh Dindur, a Computer Science graduate from KLE Technological University (7.95 CGPA). I build intelligent AI microservices, Flutter mobile apps, and worked as a QA Intern at Scaler AI Labs auditing LLM training data for OpenAI & xAI.";
 
-    if (lower.includes("scaler") || lower.includes("qa")) {
-      reply = "At Scaler AI Labs (March–June 2024, Bengaluru Onsite), I audited vendor training datasets for tier-1 AI models (OpenAI, xAI). I performed output quality analysis, evaluated edge cases, and collaborated with Strategy & Ops teams.";
+    if (lower.includes("masterji") || lower.includes("whatsapp") || lower.includes("tutor")) {
+      reply = "I built Masterji, a 24/7 Socratic AI tutor on WhatsApp for Class 10 CBSE & SSLC students using TypeScript, Fastify, Supabase, Groq, and Gemini Vision. It uses a per-phone FIFO queue, domain micro-agents, and sends 8:00 PM parent digests—try it at wa.me/917829857220!";
+    } else if (lower.includes("maya") || lower.includes("voice") || lower.includes("livekit") || lower.includes("webrtc")) {
+      reply = "Maya is my full-duplex WebRTC Voice AI clinic receptionist built with LiveKit Agents, Silero VAD, Groq Whisper, Cartesia Sonic-3, and SQLite—achieving 0.89s–1.81s turn latency, <3ms guardrails, and a 100% eval pass rate. Try the live demo at https://maya-ai-voice-receptionist.vercel.app/!";
+    } else if (lower.includes("scaler") || lower.includes("qa")) {
+      reply = "At Scaler AI Labs (March–June 2026, Bengaluru Onsite), I audited vendor training datasets for tier-1 AI models (OpenAI, xAI). I performed output quality analysis, evaluated edge cases, and collaborated with Strategy & Ops teams.";
     } else if (lower.includes("project") || lower.includes("argus") || lower.includes("careerwise") || lower.includes("story")) {
-      reply = "I've shipped 9+ projects! Key highlights include CareerWise (merged into Ed Donner's 250k+ student repo PR #485), Argus (GitHub Actions AI security bot), fine-tuned Gemma 3B Story Generator, and Face Auth with 128-D FaceNet embeddings.";
+      reply = "I've shipped 11+ projects! Key highlights include Masterji (WhatsApp Socratic AI tutor), Maya (real-time WebRTC Voice AI clinic receptionist), CareerWise (merged into Ed Donner's 250k+ student repo PR #485), and Argus (GitHub Actions AI security bot).";
     } else if (lower.includes("hire") || lower.includes("role") || lower.includes("job") || lower.includes("interview") || lower.includes("recruiter") || lower.includes("number") || lower.includes("phone") || lower.includes("naveen") || lower.includes("9901919142")) {
       reply = "Thank you so much for sharing your contact info! I'm excited about the opportunity and will reach out to you directly as requested. Looking forward to discussing the role!";
       setIsRecruiterMode(true);

@@ -42,6 +42,10 @@ export const Experience = () => {
                   </div>
                 </div>
 
+                {exp.intro && (
+                  <p className="timeline-intro">{exp.intro}</p>
+                )}
+
                 <ul className="timeline-bullets">
                   {exp.points.map((pt, pIdx) => (
                     <li key={pIdx}>
